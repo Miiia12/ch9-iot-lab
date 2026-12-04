@@ -1,0 +1,18 @@
+# BearPi-HM Nano 点灯工程构建脚本
+# 放置位置示例：
+#   applications/BearPi/BearPi-HM_Nano/sample/led_blink/BUILD.gn
+#   applications/sample/wifi-iot/app/led_blink/BUILD.gn
+
+
+static_library("led_blink") {
+  sources = [ "led_blink.c" ]
+
+  include_dirs = [
+    "//utils/native/lite/include",
+    "//base/iot_hardware/peripheral/interfaces/kits",
+    "//device/hisilicon/hispark_pegasus/sdk_liteos/include",
+    "//device/hisilicon/hispark_pegasus/hi3861_adapter/kal/cmsis",
+  ]
+}
+
+
